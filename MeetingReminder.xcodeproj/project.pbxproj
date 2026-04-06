@@ -7,6 +7,25 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		06724AB5F306F2AA2107B9AC /* GoogleCalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C76A151DE94D9BE89BD37434 /* GoogleCalendarService.swift */; };
+		2FCDA38D7193C3A1B06E3FB7 /* MeetingLinkParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 343E454D7E218E6C2B6AD2EB /* MeetingLinkParserTests.swift */; };
+		325F6F57EA8775754112C479 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF95877AD3E562E781002FC1 /* MenuBarView.swift */; };
+		363AFC6A804B18E919E95AAF /* MeetingLinkParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CD6161B07D0CAB71BA87DBB /* MeetingLinkParser.swift */; };
+		399405B159A4AAFE6AA88784 /* GoogleAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F348EE2C8FCBA6FCFD3BAA9E /* GoogleAuthManager.swift */; };
+		39D3098AED715A44976FC16E /* GoogleAuthConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B142BD4C8BB2B5548BBDC38B /* GoogleAuthConfig.swift */; };
+		4A1B0F49008E2E9693490439 /* OverlayWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E510A2DF2E244F289B9F62ED /* OverlayWindow.swift */; };
+		5867FC4D062E512A49666CE5 /* KeychainHelperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51F5908EDB6C2C4C1DB261E /* KeychainHelperTests.swift */; };
+		678C174D832B5BC87F481E9C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8A663A943F49AB6E655E07D /* SettingsView.swift */; };
+		8CE798A86785324C8C7345BB /* SecondaryOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8950BB0C482CE463EA8E2B9E /* SecondaryOverlayView.swift */; };
+		9A0FF1E0BB567275A61205B3 /* OverlayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A822AEF81EFB8E91A1BE06C /* OverlayManager.swift */; };
+		A803C51EDFD2384331B3FA31 /* AppleCalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6812B8BA6C2D4AAEFF13491F /* AppleCalendarService.swift */; };
+		BE32E6FB164FB92B6A183B40 /* GoogleCalendarServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C8C684A1566FD89AD3BE85 /* GoogleCalendarServiceTests.swift */; };
+		BF226CB8314E716D4AF46CEB /* CalendarCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A179B77315E5E3F173E23801 /* CalendarCoordinatorTests.swift */; };
+		C439383608ECEAFBE4BCEA7B /* CalendarEventTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA11EB82E178962E3F7EB493 /* CalendarEventTests.swift */; };
+		C690B4478502334941A87DDE /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A197C83F1B08E2906EE73C10 /* KeychainHelper.swift */; };
+		C96E74ECF433593E26EB542F /* OverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4311BE81F1948253457ADAC8 /* OverlayView.swift */; };
+		E788F230D0E50C7D78573524 /* CalendarEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABF68636F541952A86C4956 /* CalendarEvent.swift */; };
+		F37EB3052E9CF55CD2303DF1 /* CalendarCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32FEF268B1A7772299EABC6B /* CalendarCoordinator.swift */; };
 		F71F13DB761281DC2A88F3FE /* MeetingReminderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0622A3EE8F348ABEACBCD6A4 /* MeetingReminderApp.swift */; };
 /* End PBXBuildFile section */
 
@@ -22,9 +41,28 @@
 
 /* Begin PBXFileReference section */
 		0622A3EE8F348ABEACBCD6A4 /* MeetingReminderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingReminderApp.swift; sourceTree = "<group>"; };
+		1CD6161B07D0CAB71BA87DBB /* MeetingLinkParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingLinkParser.swift; sourceTree = "<group>"; };
 		1F9E7C7A870A4DE7A49E7D12 /* MeetingReminder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeetingReminder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		32FEF268B1A7772299EABC6B /* CalendarCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarCoordinator.swift; sourceTree = "<group>"; };
+		343E454D7E218E6C2B6AD2EB /* MeetingLinkParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingLinkParserTests.swift; sourceTree = "<group>"; };
 		39AAEA793256092C9FECEC18 /* MeetingReminderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MeetingReminderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4311BE81F1948253457ADAC8 /* OverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayView.swift; sourceTree = "<group>"; };
+		49C8C684A1566FD89AD3BE85 /* GoogleCalendarServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCalendarServiceTests.swift; sourceTree = "<group>"; };
+		6812B8BA6C2D4AAEFF13491F /* AppleCalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleCalendarService.swift; sourceTree = "<group>"; };
+		7A822AEF81EFB8E91A1BE06C /* OverlayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayManager.swift; sourceTree = "<group>"; };
+		8950BB0C482CE463EA8E2B9E /* SecondaryOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondaryOverlayView.swift; sourceTree = "<group>"; };
+		A179B77315E5E3F173E23801 /* CalendarCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarCoordinatorTests.swift; sourceTree = "<group>"; };
+		A197C83F1B08E2906EE73C10 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		AABF68636F541952A86C4956 /* CalendarEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEvent.swift; sourceTree = "<group>"; };
+		B142BD4C8BB2B5548BBDC38B /* GoogleAuthConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuthConfig.swift; sourceTree = "<group>"; };
 		B504B2825CF53C8E84AC79E9 /* MeetingReminder.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MeetingReminder.entitlements; sourceTree = "<group>"; };
+		C51F5908EDB6C2C4C1DB261E /* KeychainHelperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelperTests.swift; sourceTree = "<group>"; };
+		C76A151DE94D9BE89BD37434 /* GoogleCalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCalendarService.swift; sourceTree = "<group>"; };
+		C8A663A943F49AB6E655E07D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CA11EB82E178962E3F7EB493 /* CalendarEventTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEventTests.swift; sourceTree = "<group>"; };
+		E510A2DF2E244F289B9F62ED /* OverlayWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindow.swift; sourceTree = "<group>"; };
+		F348EE2C8FCBA6FCFD3BAA9E /* GoogleAuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuthManager.swift; sourceTree = "<group>"; };
+		FF95877AD3E562E781002FC1 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -39,6 +77,11 @@
 		36E6621800A907A6AB81A53D /* MeetingReminderTests */ = {
 			isa = PBXGroup;
 			children = (
+				A179B77315E5E3F173E23801 /* CalendarCoordinatorTests.swift */,
+				CA11EB82E178962E3F7EB493 /* CalendarEventTests.swift */,
+				49C8C684A1566FD89AD3BE85 /* GoogleCalendarServiceTests.swift */,
+				C51F5908EDB6C2C4C1DB261E /* KeychainHelperTests.swift */,
+				343E454D7E218E6C2B6AD2EB /* MeetingLinkParserTests.swift */,
 			);
 			path = MeetingReminderTests;
 			sourceTree = "<group>";
@@ -61,13 +104,67 @@
 			);
 			sourceTree = "<group>";
 		};
+		A2328CC2C403EA1F5DE5112D /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				6812B8BA6C2D4AAEFF13491F /* AppleCalendarService.swift */,
+				32FEF268B1A7772299EABC6B /* CalendarCoordinator.swift */,
+				C76A151DE94D9BE89BD37434 /* GoogleCalendarService.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
 		A9FB042CC697B1B0CCDA31AE /* MeetingReminder */ = {
 			isa = PBXGroup;
 			children = (
 				B504B2825CF53C8E84AC79E9 /* MeetingReminder.entitlements */,
 				15F8B92BC8779E9BF09A959C /* App */,
+				B05713BDB0D1E4DD6DB49B6D /* Auth */,
+				A2328CC2C403EA1F5DE5112D /* Calendar */,
+				EF77999AB6DF3CE48921A398 /* MenuBar */,
+				F9C814EAE2DE3DFD818E1E9F /* Models */,
+				CD27FF53C045089552F452A0 /* Overlay */,
 			);
 			path = MeetingReminder;
+			sourceTree = "<group>";
+		};
+		B05713BDB0D1E4DD6DB49B6D /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B142BD4C8BB2B5548BBDC38B /* GoogleAuthConfig.swift */,
+				F348EE2C8FCBA6FCFD3BAA9E /* GoogleAuthManager.swift */,
+				A197C83F1B08E2906EE73C10 /* KeychainHelper.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		CD27FF53C045089552F452A0 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				7A822AEF81EFB8E91A1BE06C /* OverlayManager.swift */,
+				4311BE81F1948253457ADAC8 /* OverlayView.swift */,
+				E510A2DF2E244F289B9F62ED /* OverlayWindow.swift */,
+				8950BB0C482CE463EA8E2B9E /* SecondaryOverlayView.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		EF77999AB6DF3CE48921A398 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				FF95877AD3E562E781002FC1 /* MenuBarView.swift */,
+				C8A663A943F49AB6E655E07D /* SettingsView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		F9C814EAE2DE3DFD818E1E9F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AABF68636F541952A86C4956 /* CalendarEvent.swift */,
+				1CD6161B07D0CAB71BA87DBB /* MeetingLinkParser.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -144,6 +241,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF226CB8314E716D4AF46CEB /* CalendarCoordinatorTests.swift in Sources */,
+				C439383608ECEAFBE4BCEA7B /* CalendarEventTests.swift in Sources */,
+				BE32E6FB164FB92B6A183B40 /* GoogleCalendarServiceTests.swift in Sources */,
+				5867FC4D062E512A49666CE5 /* KeychainHelperTests.swift in Sources */,
+				2FCDA38D7193C3A1B06E3FB7 /* MeetingLinkParserTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -151,7 +253,21 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A803C51EDFD2384331B3FA31 /* AppleCalendarService.swift in Sources */,
+				F37EB3052E9CF55CD2303DF1 /* CalendarCoordinator.swift in Sources */,
+				E788F230D0E50C7D78573524 /* CalendarEvent.swift in Sources */,
+				39D3098AED715A44976FC16E /* GoogleAuthConfig.swift in Sources */,
+				399405B159A4AAFE6AA88784 /* GoogleAuthManager.swift in Sources */,
+				06724AB5F306F2AA2107B9AC /* GoogleCalendarService.swift in Sources */,
+				C690B4478502334941A87DDE /* KeychainHelper.swift in Sources */,
+				363AFC6A804B18E919E95AAF /* MeetingLinkParser.swift in Sources */,
 				F71F13DB761281DC2A88F3FE /* MeetingReminderApp.swift in Sources */,
+				325F6F57EA8775754112C479 /* MenuBarView.swift in Sources */,
+				9A0FF1E0BB567275A61205B3 /* OverlayManager.swift in Sources */,
+				C96E74ECF433593E26EB542F /* OverlayView.swift in Sources */,
+				4A1B0F49008E2E9693490439 /* OverlayWindow.swift in Sources */,
+				8CE798A86785324C8C7345BB /* SecondaryOverlayView.swift in Sources */,
+				678C174D832B5BC87F481E9C /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
