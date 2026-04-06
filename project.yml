@@ -1,0 +1,42 @@
+name: MeetingReminder
+
+options:
+  bundleIdPrefix: com.chrisgmsl22
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+
+targets:
+  MeetingReminder:
+    type: application
+    platform: macOS
+    sources:
+      - MeetingReminder
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.chrisgmsl22.MeetingReminder
+        INFOPLIST_KEY_LSUIElement: true
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_KEY_CFBundleDisplayName: "Meeting Reminder"
+        INFOPLIST_KEY_NSCalendarsUsageDescription: "Meeting Reminder needs calendar access to show upcoming meetings."
+        CODE_SIGN_ENTITLEMENTS: MeetingReminder/MeetingReminder.entitlements
+    entitlements:
+      path: MeetingReminder/MeetingReminder.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+        com.apple.security.network.client: true
+
+  MeetingReminderTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - MeetingReminderTests
+    dependencies:
+      - target: MeetingReminder
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
